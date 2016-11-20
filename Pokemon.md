@@ -1,0 +1,127 @@
+# Tabla con todos los pokemon que se pueden conseguir en cada localización.
+
+<style type="text/css">
+	table.tableizer-table {
+		font-size: 12px;
+		border: 1px solid #CCC; 
+		font-family: Arial, Helvetica, sans-serif;
+	} 
+	.tableizer-table td {
+		padding: 4px;
+		margin: 3px;
+		border: 1px solid #CCC;
+	}
+	.tableizer-table th {
+		background-color: #104E8B; 
+		color: #FFF;
+		font-weight: bold;
+	}
+</style>
+<table class="tableizer-table">
+<thead><tr class="tableizer-firstrow"><th>Mapa</th><th>Pokemon</th><th>Probabilidad</th><th>Hábitat</th></tr></thead><tbody>
+ <tr><td>Quintanilla Ríopico</td><td>Weedle</td><td>40%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Caterpie</td><td>40%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Wurmple</td><td>19%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Nincada</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>Bosque (este)</td><td>Weedle</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Caterpie</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Bellsprout</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Oddish</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Wurmple</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Budew</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Hoppip</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Cherubi</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Exeggcute</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Farfetch'd</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Igglybuff</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Eevee</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>Bosque (oeste)</td><td>Sewadle</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Caterpie</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Bellsprout</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Burmy</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Ledyba</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Venonat</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Spinarak</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Cherubi</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Pineco</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Sentret</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Happiny</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Slakoth</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>Campos</td><td>Rattata</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Pidgey</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Taillow</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Ekans</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Starly</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Zigzagoon</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Bidoof</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Skitty</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Lillipup</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Pidove</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Spearow</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Drilbur</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Bulbasur</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Chikorita</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Treecko</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Turtwig</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Snivy</td><td>???</td><td>???</td></tr>
+ <tr><td>Ruta 1</td><td>Rattata</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Pidgey</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Taillow</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Ekans</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Starly</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Zigzagoon</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Bidoof</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Skitty</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Lillipup</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Pidove</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Spearow</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Munchlax</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Magikarp</td><td>70%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Surskit</td><td>30%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Poliwag</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Buizel</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Azurill</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Feebas</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Dratini</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Squirtle</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Totodile</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Mudkip</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Piplup</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Oshawot</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Zubat</td><td>98%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Roggenrola</td><td>1%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Shieldon</td><td>1%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Geodude</td><td>???</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Aron</td><td>???</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Larvitar</td><td>???</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Charmander</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Cyndaquil</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Torchic</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Chimchar</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Tepig</td><td>???</td><td>???</td></tr>
+ <tr><td>Villafría</td><td>Vulpix</td><td>???</td><td>???</td></tr>
+ <tr><td>Pasaje de Villafría</td><td>Snorunt</td><td>20%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Smoochum</td><td>20%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Spheal</td><td>20%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Seel</td><td>14%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Sneasel</td><td>14%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Swinub</td><td>6%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Delibird</td><td>6%</td><td>Cueva</td></tr>
+ <tr><td>Ruta 2</td><td>Nidoran ♀</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Nidoran ♂</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Meowth</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Cleffa</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Sunkern</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Snubull</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Poochyena</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Whismur</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Mareep</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Skitty</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Ralts</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Abra</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Zubat</td><td>53%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Geodude</td><td>35%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Aron</td><td>10%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Onix</td><td>1%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Nosepass</td><td>1%</td><td>Cueva</td></tr>
+</tbody></table>
