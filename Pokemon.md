@@ -124,4 +124,30 @@
  <tr><td>&nbsp;</td><td>Aron</td><td>10%</td><td>Cueva</td></tr>
  <tr><td>&nbsp;</td><td>Onix</td><td>1%</td><td>Cueva</td></tr>
  <tr><td>&nbsp;</td><td>Nosepass</td><td>1%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Magikarp</td><td>70%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Surskit</td><td>30%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Poliwag</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Buizel</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Azurill</td><td>???</td><td>Agua</td></tr>
+ <tr><td>Firestone</td><td>Voltorb</td><td>30%</td><td>Fábrica</td></tr>
+ <tr><td>&nbsp;</td><td>Porygon</td><td>25%</td><td>Fábrica</td></tr>
+ <tr><td>&nbsp;</td><td>Electrike</td><td>10%</td><td>Fábrica</td></tr>
+ <tr><td>&nbsp;</td><td>Elekid</td><td>10%</td><td>Fábrica</td></tr>
+ <tr><td>&nbsp;</td><td>Machop</td><td>10%</td><td>Fábrica</td></tr>
+ <tr><td>&nbsp;</td><td>Magnemite</td><td>5%</td><td>Fábrica</td></tr>
+ <tr><td>&nbsp;</td><td>Pichu</td><td>5%</td><td>Fábrica</td></tr>
+ <tr><td>&nbsp;</td><td>Tyrogue</td><td>5%</td><td>Fábrica</td></tr>
+ <tr><td>Polígono de Gamonal</td><td>Ditto</td><td>???</td><td>???</td></tr>
+ <tr><td>Ruta 3</td><td>Geodude</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Seedot</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Shroomish</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Lotad</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Hoothoot</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Shinx</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Rhyhorn</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Sentret</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Teddiursa</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Zangoose</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Audino</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Mime Jr.</td><td>1%</td><td>Hierba</td></tr>
 </tbody></table>
