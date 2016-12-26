@@ -150,4 +150,56 @@
  <tr><td>&nbsp;</td><td>Zangoose</td><td>4%</td><td>Hierba</td></tr>
  <tr><td>&nbsp;</td><td>Audino</td><td>1%</td><td>Hierba</td></tr>
  <tr><td>&nbsp;</td><td>Mime Jr.</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>San Cristóbal</td><td>Geodude</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Seedot</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Shroomish</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Lotad</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Hoothoot</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Shinx</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Rhyhorn</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Sentret</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Teddiursa</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Zangoose</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Psyduck</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Munna</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Magikarp</td><td>70%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Psyduck</td><td>30%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Krabby</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Barboach</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Remoraid</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Tympole</td><td>???</td><td>???</td></tr>
+ <tr><td>&nbsp;</td><td>Riolu</td><td>???</td><td>???</td></tr>
+ <tr><td>Ruta 4</td><td>Sandshrew</td><td>20%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Phanpy</td><td>20%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Diglett</td><td>10%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Hippopotas</td><td>10%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Geodude</td><td>10%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Drilbur</td><td>10%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Rhyhorn</td><td>5%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Sandile</td><td>5%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Gligar</td><td>4%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Cubone</td><td>4%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Baltoy</td><td>1%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Trapinch</td><td>1%</td><td>Arena</td></tr>
+ <tr><td>&nbsp;</td><td>Magikarp</td><td>70%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Psyduck</td><td>30%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Krabby</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Barboach</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Remoraid</td><td>???</td><td>Agua</td></tr>
+ <tr><td>Villimar</td><td>Sandshrew</td><td>20%</td><td>Arena/Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Phanpy</td><td>20%</td><td>Arena/Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Diglett</td><td>10%</td><td>Arena/Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Hippopotas</td><td>10%</td><td>Arena/Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Geodude</td><td>10%</td><td>Arena/Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Drilbur</td><td>10%</td><td>Arena/Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Rhyhorn</td><td>5%</td><td>Arena/Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Sandile</td><td>5%</td><td>Arena/Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Gligar</td><td>4%</td><td>Arena/Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Cubone</td><td>4%</td><td>Arena/Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Baltoy</td><td>1%</td><td>Arena/Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Trapinch</td><td>1%</td><td>Arena/Cueva</td></tr>
+ <tr><td>Ruinas</td><td>Unown</td><td>79%</td><td>Ruinas</td></tr>
+ <tr><td>&nbsp;</td><td>Gastly</td><td>20%</td><td>Ruinas</td></tr>
+ <tr><td>&nbsp;</td><td>Baltoy</td><td>1%</td><td>Ruinas</td></tr>
+ <tr><td>&nbsp;</td><td>Gible</td><td>???</td><td>Ruinas</td></tr>
 </tbody></table>
