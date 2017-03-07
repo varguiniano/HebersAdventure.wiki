@@ -1,5 +1,8 @@
 # Tabla con todos los pokemon que se pueden conseguir en cada localización.
 
+## Tabla correspondiente a la versión Alpha-v0.3.2.190217.
+## Es evidente que esta sección contiene SPOILERS. 
+
 <style type="text/css">
 	table.tableizer-table {
 		font-size: 12px;
