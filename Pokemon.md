@@ -1,6 +1,6 @@
 # Tabla con todos los pokemon que se pueden conseguir en cada localización.
 
-## Tabla correspondiente a la versión Alpha-v0.3.2.190217.
+## Tabla correspondiente a la versión Alpha-v0.4.140317.
 ## Es evidente que esta sección contiene SPOILERS. 
 
 <style type="text/css">
@@ -205,4 +205,83 @@
  <tr><td>&nbsp;</td><td>Gastly</td><td>20%</td><td>Ruinas</td></tr>
  <tr><td>&nbsp;</td><td>Baltoy</td><td>1%</td><td>Ruinas</td></tr>
  <tr><td>&nbsp;</td><td>Gible</td><td>???</td><td>Ruinas</td></tr>
+ <tr><td>Ruta 5</td><td>Poochyena</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Farfetcch'd</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Shroomish</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Petilil</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Tangela</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Natu</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Ducklett</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Yanma</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Paras</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Deerling</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Stunky</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Zorua</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Magikarp</td><td>65%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Psyduck</td><td>30%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Ducklett</td><td>5%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Krabby</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Barboach</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Remoraid</td><td>???</td><td>Agua</td></tr>
+ <tr><td>Ruta 8</td><td>Poochyena</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Purrloin</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Murkrow</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Houndour</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Stunky</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Scraggy</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Liepard</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Shuppet</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Ghastly</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Yamask</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Frillish</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Misdreavous</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>Ruta 7</td><td>Poochyena</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Farfetcch'd</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Shroomish</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Petilil</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Tangela</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Natu</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Ducklett</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Yanma</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Paras</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Deerling</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Stunky</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Zorua</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>Politécnica</td><td>Magikarp</td><td>65%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Psyduck</td><td>30%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Ducklett</td><td>5%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Krabby</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Barboach</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Remoraid</td><td>???</td><td>Agua</td></tr>
+ <tr><td>Ruta 8</td><td>Bidoof</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Farfetcch'd</td><td>20%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Psyduck</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Ducklett</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Wooper</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Lotad</td><td>10%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Ducklett</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Yanma</td><td>5%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Krabby</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Slowpoke</td><td>4%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Poliwhirl</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Buizel</td><td>1%</td><td>Hierba</td></tr>
+ <tr><td>&nbsp;</td><td>Magikarp</td><td>61%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Psyduck</td><td>30%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Ducklett</td><td>5%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Surskit</td><td>4%</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Krabby</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Barboach</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Remoraid</td><td>???</td><td>Agua</td></tr>
+ <tr><td>&nbsp;</td><td>Geodude</td><td>20%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Golbat</td><td>20%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Machop</td><td>10%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Meowth</td><td>10%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Wooper</td><td>10%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Parasect</td><td>10%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Makey</td><td>5%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Makuhita</td><td>5%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Gastly</td><td>4%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Graveler</td><td>4%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Krabby</td><td>1%</td><td>Cueva</td></tr>
+ <tr><td>&nbsp;</td><td>Dwebble</td><td>1%</td><td>Cueva</td></tr>
 </tbody></table>
