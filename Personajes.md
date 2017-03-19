@@ -40,7 +40,7 @@
  <tr><td>Madre de Cas</td><td>San Cristobal</td></tr>
  <tr><td>Montañero Pardo</td><td>EPS</td></tr>
  <tr><td>Pelirroja Lucía</td><td>G3-Gimnasio</td></tr>
- <tr><td>Piloto toro</td><td>Aeropuerto</td></tr>
+ <tr><td>Piloto Toro</td><td>Aeropuerto</td></tr>
  <tr><td>Pueblerino Perejiles</td><td>Quintanilla Ríopico</td></tr>
  <tr><td>Quita-Movimientos</td><td>Centro-Plaza España</td></tr>
  <tr><td>Repelente Piñeiro</td><td>Ruta 5</td></tr>
