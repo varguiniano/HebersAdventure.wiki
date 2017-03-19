@@ -1,8 +1,8 @@
 # Heber's Adventure
 ## Instalación
 
-Descargar la última versión y ejecutar el exe, preguntará en qué directorio quieres instalarlo. Para jugar, solo hace falta ejecutar game.exe. Se recomienda instalar las fuentes de la carpeta fonts.
+Descargar la última versión y ejecutar el exe, preguntará en qué directorio quieres instalarlo. Para jugar, se puede ejecutar en el acceso directo que se creará o el archivo Game.exe situado en la carpeta en la que instaló.
 
 ## Actualización
 
-Para actualizar basta con extraer en la misma carpeta y sobreescribir, aunque se recomienda borrar la carpeta anterior. La partida se conservará.
+Para actualizar basta con ejecutar el nuevo instalador. La partida se conservará.
