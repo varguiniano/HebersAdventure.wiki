@@ -11,3 +11,7 @@ Sin embargo, dejar de lado la Win32API implicar dejar de lado los RTP, bibliotec
 El único port que se ha conseguido hacer de Pokemon Essentials a otras plataformas ha sido a Linux mediante el uso de [Wine](https://www.winehq.org/) y se cree que se la misma manera sería posible portarlo a MacOS. Debido a la inexistencia de una herramienta similar en plataformas móviles o consolas, portar Héber's Adventure a Android, iOS o PS4 es a día de hoy virtualmente IMPOSIBLE. EL único port posible sería a una Xbox One si esta se ha actualizado a Windows 10, y aún así requeriría horas de esfuerzo que no merecen la pena.
 
 Si alguno está interesado en investigar más este asunto o realizar algún port del juego, puede ponerse en contacto con el equipo de desarrollo.
+
+## Actualización
+
+Se ha comprobado que ni el instalador ni los archivos fuente directamente deployeados funcionan en Linux con Wine. Probado con Wine 1.9.20 en Ubuntu 16.40.
